@@ -10,8 +10,7 @@
 
 ## Данные
 
-House Sales in King County, WA (Kaggle) - тот же датасет, что и в проекте
-housing-price-linear-regression.
+Housing price dataset (Kaggle) - https://www.kaggle.com/datasets/sukhmandeepsinghbrar/housing-price-dataset.
 
 - 21 613 строк, 21 столбец -> после очистки 21 592
 - Удаление выбросов по квантилям 0.005/0.995 (price, sqft_living): 21 170
